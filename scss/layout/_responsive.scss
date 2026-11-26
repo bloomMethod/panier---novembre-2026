@@ -1,0 +1,144 @@
+@media screen and (max-width: 500px) {
+  body {
+    nav {
+      width: 100%;
+      grid-template-columns: 1fr auto;
+      padding: 15px 20px;
+      .logo {
+        .img {
+          gap: 10px;
+        }
+      }
+      .options {
+        display: none;
+      }
+    }
+    .div-background-color {
+      .div-content {
+        width: 100%;
+        header {
+          width: 90%;
+          margin: 0px auto 35px auto;
+          grid-template-columns: 1fr;
+          padding: 50px 20px;
+          .presentacion {
+            .servicios {
+              ul {
+                li {
+                  font-weight: bold;
+                }
+              }
+            }
+            .title {
+              p {
+                font-size: 25px;
+                &.pink {
+                  margin-top: -15px;
+                }
+              }
+            }
+            .descripcion {
+              p {
+                font-size: 14px;
+              }
+            }
+          }
+          .visual {
+            display: none;
+          }
+        }
+        section {
+          width: 100%;
+          grid-template-columns: 1fr;
+          .products-section {
+            .products-section__eyebrow {
+              display: block;
+              margin: 0px 24px;
+            }
+            .products-section__header {
+              width: 90%;
+              margin: 0px auto 20px auto;
+              grid-template-columns: 1fr;
+              .products-section__subtitle {
+                display: none;
+              }
+            }
+            .products-list {
+              width: 90%;
+              margin: 0px auto;
+              grid-template-columns: 1fr;
+            }
+          }
+          .cart {
+            width: 90%;
+            margin: 0px auto;
+            .cart__header {
+              grid-template-columns: 3fr 1fr;
+              .cart__purchase{
+                span {
+                  display: block;
+                }
+              }
+              .cart__summary {
+                text-align: center;
+              }
+            }
+            .cart__list {
+              &::-webkit-scrollbar {
+                display: none; // Chrome, Safari y Edge
+              }
+            }
+          }
+        }
+      }
+    }
+    footer {
+      display: grid;
+      grid-template-columns: 75px 1fr 85px;
+      align-items: center;
+      width: 100%;
+      margin: 0 auto;
+      padding: 15px 12px;
+      gap: 6px;
+      position: relative;
+      .logo {
+        min-width: 0px;
+        overflow: hidden;
+        justify-self: start;
+        .img {
+          gap: 10px;
+          h1 {
+            font-size: 13px;
+          }
+          img {
+            width: 25px;
+            height: 25px;
+          }
+        }
+      }
+
+      .experiencia,
+      .year {
+        min-width: 0px;
+        font-size: 8px;
+        text-align: center;
+      }
+      .experiencia {
+        grid-column: 2;
+        justify-self: stretch;
+        width: 100%;
+        margin: 0;
+        font-size: 9px;
+        white-space: nowrap;
+        text-align: center;
+        position: relative;
+        left: 20px;
+      }
+      .year {
+        justify-self: end;
+        white-space: nowrap;
+        font-size: 7px;
+      }
+    }
+  }
+}

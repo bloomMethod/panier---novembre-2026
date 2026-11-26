@@ -1,0 +1,40 @@
+@use "../abstracts/variables" as *;
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    width: $container-width;
+    margin: 0px auto;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    padding: 15px 0px;
+    border-top: 1px solid rgba(0, 0, 0, 0.062);
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.041);
+    .logo {
+      .img {
+        display: grid;
+        grid-template-columns: 1fr 7fr;
+        align-self: center;
+        text-decoration: none;
+        h1 {
+          font-size: 18px;
+          height: auto;
+          align-self: center;
+          color: black;
+          span {
+            color: rgb(113, 74, 177);
+          }
+        }
+      }
+    }
+    .experiencia {
+      justify-self: center;
+    }
+    .year {
+      justify-self: flex-end;
+    }
+    .experiencia,
+    .year {
+      color: rgba(0, 0, 0, 0.455);
+    }
+  }

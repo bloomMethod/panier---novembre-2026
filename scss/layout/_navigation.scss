@@ -1,0 +1,58 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+nav {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    width: $container-width;
+    margin: 0px auto;
+    background-color: $color-white;
+    padding: 15px 0px;
+    border-bottom: 1px solid rgba(33, 24, 24, 0.062);
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.041);
+    .logo {
+      .img {
+        display: grid;
+        grid-template-columns: 1fr 7fr;
+        align-self: center;
+        text-decoration: none;
+        h1 {
+          font-size: 18px;
+          height: auto;
+          align-self: center;
+          color: black;
+          span {
+            color: rgb(113, 74, 177);
+          }
+        }
+      }
+    }
+    .options {
+      justify-self: center;
+      @include grid-two-columns;
+      gap: 45px;
+      a {
+        text-decoration: none;
+        cursor: pointer;
+        color: rgb(97, 96, 96);
+        font-size: 14px;
+      }
+    }
+    .carrito {
+      justify-self: end;
+      a {
+        width: 120px;
+        padding: 10px;
+        border-radius: 13px;
+        border-style: none;
+        background-color: #fff;
+        border: 1px solid rgba(0, 0, 0, 0.068);
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 15px;
+        text-decoration: none;
+        color: black;
+      }
+    }
+  }

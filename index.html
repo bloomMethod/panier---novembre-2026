@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -53,25 +53,25 @@
           </div>
         </header>
         <section>
-          <div class="productos" id="productos">
-            <span>notre choix</span>
-            <div class="titulo">
-              <p class="destacados">Produits populaires</p>
-              <p class="calidad">Qualité et simplicité</p>
+          <div class="products-section" id="productos">
+            <span class="products-section__eyebrow">notre choix</span>
+            <div class="products-section__header">
+              <p class="products-section__title">Produits populaires</p>
+              <p class="products-section__subtitle">Qualité et simplicité</p>
             </div>
-            <div class="lista-productos"></div>
+            <div class="products-list"></div>
           </div>
-          <div class="carrito">
-            <div class="encabezado">
-              <div class="compra">
+          <div class="cart">
+            <div class="cart__header">
+              <div class="cart__purchase">
                 <span>Votre achat</span>
                 <span class="mi-carrito">Mon panier 🛍️</span>
               </div>
-              <span class="resumen">Résumé</span>
+              <span class="cart__summary">Résumé</span>
             </div>
-            <div class="lista-carrito"></div>
-            <span id="total"></span>
-            <button id="vaciar">Vider le panier</button>
+            <div class="cart__list"></div>
+            <span class="cart__total" id="total"></span>
+            <button class="cart__clear" id="vaciar">Vider le panier</button>
             <p>
               Les produits de ton panier se sauvegardent dans ce navigateur.
             </p>
@@ -90,6 +90,6 @@
       <p class="experiencia">Une simple expérience d'achat</p>
       <p class="year">© 2026 Nova Store</p>
     </footer>
-    <script src="JS/carritoFinal.js"></script>
+    <script type="module" src="JS/main.js"></script>
   </body>
 </html>
